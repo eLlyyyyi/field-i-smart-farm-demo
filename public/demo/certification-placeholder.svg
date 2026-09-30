@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" role="img" aria-labelledby="title desc">
+  <title id="title">Sample certification card</title>
+  <desc id="desc">A clearly labeled portfolio placeholder that is not an official certificate.</desc>
+  <rect width="900" height="1120" rx="44" fill="#f4fff6"/>
+  <rect x="36" y="36" width="828" height="1048" rx="30" fill="#fff" stroke="#168b45" stroke-width="10"/>
+  <circle cx="450" cy="260" r="112" fill="#dcf8e4"/>
+  <path d="M450 178c-60 32-92 84-92 153 67 0 125-36 158-101 16-31 24-60 25-88-33 1-63 13-91 36Z" fill="#168b45"/>
+  <path d="M384 326c72-28 119-70 157-131" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+  <text x="450" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="66" font-weight="800" fill="#123d24">SAMPLE CERTIFICATE</text>
+  <text x="450" y="535" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#4b6c57">PORTFOLIO DEMO · NOT AN OFFICIAL DOCUMENT</text>
+  <line x1="150" y1="630" x2="750" y2="630" stroke="#cde7d3" stroke-width="4"/>
+  <text x="170" y="700" font-family="Arial, sans-serif" font-size="32" fill="#315741">Holder</text>
+  <text x="730" y="700" text-anchor="end" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#172f20">Sample Farm</text>
+  <text x="170" y="785" font-family="Arial, sans-serif" font-size="32" fill="#315741">Status</text>
+  <text x="730" y="785" text-anchor="end" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#172f20">Demo data only</text>
+  <text x="450" y="950" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#5f7d68">This illustration replaces private and potentially misleading documents.</text>
+</svg>

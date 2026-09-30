@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-labelledby="title desc">
+  <title id="title">Anonymous demo farmer avatar</title>
+  <desc id="desc">A neutral illustrated avatar used instead of real team member photos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9fff0"/>
+      <stop offset="1" stop-color="#bdeecb"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="360" rx="36" fill="url(#bg)"/>
+  <circle cx="160" cy="128" r="68" fill="#ffd7b8"/>
+  <path d="M92 126c2-51 31-79 70-79 42 0 69 30 69 76-22-25-44-37-70-37-26 0-49 13-69 40Z" fill="#3d553f"/>
+  <path d="M54 344c8-89 43-135 106-135s98 46 106 135Z" fill="#168b45"/>
+  <path d="M132 140c8 8 16 12 28 12s21-4 29-12" fill="none" stroke="#8b5e48" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="134" cy="120" r="5" fill="#3f3029"/>
+  <circle cx="187" cy="120" r="5" fill="#3f3029"/>
+  <circle cx="244" cy="65" r="30" fill="#fff" opacity=".9"/>
+  <path d="M244 49v32M228 65h32" stroke="#168b45" stroke-width="8" stroke-linecap="round"/>
+</svg>

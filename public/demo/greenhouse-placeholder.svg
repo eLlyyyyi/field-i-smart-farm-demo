@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" role="img" aria-labelledby="title desc">
+  <title id="title">Smart greenhouse demo scene</title>
+  <desc id="desc">An illustrated greenhouse placeholder replacing private and oversized field photographs.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dff8ff"/><stop offset="1" stop-color="#f7fff4"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#77c36a"/><stop offset="1" stop-color="#2b7a3b"/></linearGradient>
+  </defs>
+  <rect width="1600" height="800" fill="url(#sky)"/>
+  <rect y="530" width="1600" height="270" fill="url(#ground)"/>
+  <path d="M210 535 420 220h760l210 315Z" fill="#fff" fill-opacity=".62" stroke="#279551" stroke-width="18"/>
+  <path d="M420 220v315M1180 220v315M800 220v315" stroke="#279551" stroke-width="12" opacity=".7"/>
+  <path d="M270 610c220-120 840-120 1060 0M250 690c250-120 850-120 1100 0" fill="none" stroke="#d9f4c7" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="800" cy="390" r="82" fill="#fff" opacity=".9"/>
+  <path d="M800 344v92M754 390h92" stroke="#168b45" stroke-width="22" stroke-linecap="round"/>
+  <text x="800" y="495" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#126634">PORTFOLIO DEMO</text>
+</svg>
