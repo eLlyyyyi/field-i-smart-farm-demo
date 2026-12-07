@@ -2,6 +2,9 @@
 
 스마트팜의 농장 탐색, 작물 상태 모니터링, 가상 로드뷰, 농장 프로필 흐름을 한 화면에서 체험할 수 있도록 만든 React 기반 포트폴리오 데모입니다.
 
+- **팀 성과** · 2026 Spark Design Awards Spring Student Finalist (FieldEye). [Spark 공식 갤러리](https://galleries.sparkawards.com/gallery?comp=1107&entry=8b9186a3-275c-49d2-822a-2f9718523f7&year=2026)
+- **담당** · React로 농장 탐색, 구역별 상태 상세, 가상 로드뷰를 확인할 수 있는 웹 데모 구현
+
 ## Highlights
 
 - 모바일 중심 스마트팜 사용자 흐름
